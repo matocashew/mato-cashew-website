@@ -16,11 +16,21 @@ export const newsService = {
         ...entry,
         slug: entry.data.slug ?? entry.data.translationKey ?? entry.id.replace(/^km\//, "").replace(/\.mdx?$/, ""),
       }))
-      .sort(
-        (a, b) =>
+      // Keep bilingual news ordering deterministic.
+      .sort((a, b) => {
+        const dateOrder =
           b.data.publishedAt.getTime() -
-          a.data.publishedAt.getTime()
-      );
+          a.data.publishedAt.getTime();
+
+        if (dateOrder !== 0) {
+          return dateOrder;
+        }
+
+        const keyA = a.data.translationKey;
+        const keyB = b.data.translationKey;
+
+        return keyA < keyB ? -1 : keyA > keyB ? 1 : 0;
+      });
   },
 
   async getBySlug(
