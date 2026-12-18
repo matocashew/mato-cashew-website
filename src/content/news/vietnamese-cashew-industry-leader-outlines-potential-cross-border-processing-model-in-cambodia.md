@@ -39,7 +39,7 @@ In a report published on December 15, 2026, the Cashew Nut Association of Cambod
 
 ## A Potential Cross-Border Processing Model
 
-In an interview published on December 13, Son described how Vietnamese businesses could establish processing operations in Cambodia and use machinery to undertake an estimated 80–85% of the production process.
+In an interview published on December 13, Vũ Thái Sơn said that if Vietnamese companies set up cashew processing operations in Cambodia, machinery could finish about 80–85% of the cashew products.
 
 Partially processed cashews could subsequently be sent to Vietnam for finishing. Training could enable Cambodian employees to undertake additional production stages over time.
 
